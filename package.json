@@ -1,0 +1,31 @@
+{
+  "name": "dials",
+  "author": "lewisrai",
+  "version": "1.0.0",
+  "keywords": ["pebble-app"],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "dials",
+    "uuid": "754e6f93-74e5-4416-8a8f-4a619502c0e9",
+    "sdkVersion": "3",
+    "enableMultiJS": false,
+    "targetPlatforms": [
+      "gabbro"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "capabilities": ["health"],
+    "messageKeys": [],
+    "resources": {
+      "media": [
+        {
+          "type": "bitmap",
+          "name": "FACE",
+          "file": "face.png"
+        }
+      ]
+    }
+  }
+}
