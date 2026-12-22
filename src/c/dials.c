@@ -1,8 +1,8 @@
 #include <pebble.h>
 
-static Window* s_window = nullptr;
-static BitmapLayer* s_face_layer = nullptr;
-static GBitmap* s_face_bitmap = nullptr;
+static Window* s_window = NULL;
+static BitmapLayer* s_face_layer = NULL;
+static GBitmap* s_face_bitmap = NULL;
 
 static void init(void);
 static void window_load(Window* window);
