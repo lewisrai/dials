@@ -79,11 +79,12 @@ SUBDIAL_MARK_LENGTH = 6
 SUBDIAL_MARK_THICKNESS = 2
 SUBDIAL_ICON_DISTANCE = 20
 
-# North date box outline (no text is drawn inside it). Keep dimensions and
-# placement in sync with date_box in src/c/dials.c.
-DATE_BOX_WIDTH = 42
+# North date box outline (no text is drawn inside it). Keep its width and
+# horizontal placement aligned with src/c/dials.c, but do not copy the date
+# text box's y coordinate or height from that file.
+DATE_BOX_WIDTH = 40
 DATE_BOX_HEIGHT = 15
-DATE_BOX_TOP_OFFSET = 5
+DATE_BOX_TOP_OFFSET = 0
 DATE_BOX_THICKNESS = 1
 
 
@@ -95,6 +96,9 @@ DATE_BOX_THICKNESS = 1
 # at the bottom.
 _SUBDIAL_MARK_ANGLES = (0.0, 30.0, 60.0, 90.0, 120.0, 150.0,
                         210.0, 240.0, 270.0, 300.0, 330.0)
+
+# The south dial keeps only the five markings across its top arc.
+_SOUTH_SUBDIAL_MARK_ANGLES = (300.0, 330.0, 0.0, 30.0, 60.0)
 
 
 def _validate_settings():
@@ -270,13 +274,13 @@ def render_watchface():
         # Dials directly east, south and west of the centre, with an icon in
         # each bottom gap: battery, notification, and footsteps.
         subdials = (
-            (90.0, _draw_battery_icon),
-            (180.0, _draw_message_icon),
-            (270.0, _draw_footsteps_icon),
+            (90.0, _SUBDIAL_MARK_ANGLES, _draw_battery_icon),
+            (180.0, _SOUTH_SUBDIAL_MARK_ANGLES, _draw_message_icon),
+            (270.0, _SUBDIAL_MARK_ANGLES, _draw_footsteps_icon),
         )
-        for subarea_angle, draw_icon in subdials:
+        for subarea_angle, mark_angles, draw_icon in subdials:
             dial_center = _polar_point(center, SUBAREA_DISTANCE, subarea_angle)
-            for mark_angle in _SUBDIAL_MARK_ANGLES:
+            for mark_angle in mark_angles:
                 _draw_mark(
                     painter, dial_center, mark_angle,
                     SUBDIAL_MARK_DISTANCE, SUBDIAL_MARK_LENGTH,
