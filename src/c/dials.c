@@ -52,59 +52,51 @@ static void draw_letter(GContext* ctx, int32_t letter_enum, int16_t x, int16_t y
         graphics_fill_rect(ctx, GRect(x + 2, y + 1, 1, 10), 0, GCornerNone);
         break;
     case LETTER_U:
-        graphics_fill_rect(ctx, GRect(x, y, 1, 10), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x, y, 1, 11), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 1, y + 10, 4, 1), 0, GCornerNone);
         graphics_fill_rect(ctx, GRect(x + 4, y, 1, 10), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 1, y + 10, 3, 1), 0, GCornerNone);
         break;
     case LETTER_E:
-        graphics_fill_rect(ctx, GRect(x, y, 5, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 1, 1, 4), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 5, 4, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 6, 1, 4), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 10, 5, 1), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x, y, 1, 11), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 1, y, 4, 1), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 1, y + 5, 4, 1), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 1, y + 10, 4, 1), 0, GCornerNone);
         break;
     case LETTER_N:
-        graphics_fill_rect(ctx, GRect(x, y, 1, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 4, y, 1, 6), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 1, 2, 2), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 3, 1, 8), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 2, y + 3, 1, 3), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 3, y + 6, 2, 2), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 4, y + 8, 1, 3), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x, y, 1, 11), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 1, y + 2, 1, 2), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 2, y + 4, 1, 3), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 3, y + 7, 1, 2), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 4, y, 1, 11), 0, GCornerNone);
         break;
     case LETTER_S:
-        graphics_fill_rect(ctx, GRect(x + 1, y, 4, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 1, 1, 4), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 1, y + 5, 3, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 4, y + 6, 1, 4), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x, y, 5, 1), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x, y + 1, 1, 5), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 1, y + 5, 4, 1), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 4, y + 6, 1, 5), 0, GCornerNone);
         graphics_fill_rect(ctx, GRect(x, y + 10, 4, 1), 0, GCornerNone);
         break;
     case LETTER_A:
-        graphics_fill_rect(ctx, GRect(x + 1, y, 3, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 1, 1, 4), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 4, y + 1, 1, 4), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 5, 5, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 6, 1, 5), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 4, y + 6, 1, 5), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x, y, 1, 11), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 1, y, 4, 1), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 4, y + 1, 1, 10), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 1, y + 5, 3, 1), 0, GCornerNone);
         break;
     case LETTER_D:
-        graphics_fill_rect(ctx, GRect(x, y, 4, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 1, 1, 9), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x, y, 1, 11), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 1, y, 3, 1), 0, GCornerNone);
         graphics_fill_rect(ctx, GRect(x + 4, y + 1, 1, 9), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 10, 4, 1), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 1, y + 10, 3, 1), 0, GCornerNone);
         break;
     case LETTER_F:
-        graphics_fill_rect(ctx, GRect(x, y, 5, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 1, 1, 4), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 5, 4, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 6, 1, 5), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x, y, 1, 11), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 1, y, 4, 1), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 1, y + 5, 4, 1), 0, GCornerNone);
         break;
     case LETTER_H:
-        graphics_fill_rect(ctx, GRect(x, y, 1, 5), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 4, y, 1, 5), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 5, 5, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 6, 1, 5), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 4, y + 6, 1, 5), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x, y, 1, 11), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 4, y, 1, 11), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 1, y + 5, 3, 1), 0, GCornerNone);
         break;
     case LETTER_I:
         graphics_fill_rect(ctx, GRect(x, y, 5, 1), 0, GCornerNone);
@@ -112,38 +104,32 @@ static void draw_letter(GContext* ctx, int32_t letter_enum, int16_t x, int16_t y
         graphics_fill_rect(ctx, GRect(x, y + 10, 5, 1), 0, GCornerNone);
         break;
     case LETTER_M:
-        graphics_fill_rect(ctx, GRect(x, y, 1, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 4, y, 1, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 1, 2, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 3, y + 1, 2, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 2, 1, 9), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 2, y + 2, 1, 2), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 4, y + 2, 1, 9), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x, y, 1, 11), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 1, y + 2, 1, 2), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 2, y + 4, 1, 3), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 3, y + 2, 1, 2), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 4, y, 1, 11), 0, GCornerNone);
         break;
     case LETTER_O:
-        graphics_fill_rect(ctx, GRect(x + 1, y, 3, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 1, 1, 9), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x, y, 5, 1), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x, y + 1, 1, 10), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 1, y + 10, 4, 1), 0, GCornerNone);
         graphics_fill_rect(ctx, GRect(x + 4, y + 1, 1, 9), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 1, y + 10, 3, 1), 0, GCornerNone);
         break;
     case LETTER_R:
-        graphics_fill_rect(ctx, GRect(x, y, 4, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 1, 1, 4), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x, y, 1, 11), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 1, y, 3, 1), 0, GCornerNone);
         graphics_fill_rect(ctx, GRect(x + 4, y + 1, 1, 4), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 5, 4, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 6, 1, 5), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 2, y + 6, 1, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 3, y + 7, 1, 2), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 4, y + 9, 1, 2), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 1, y + 5, 3, 1), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 3, y + 6, 1, 2), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 4, y + 8, 1, 3), 0, GCornerNone);
         break;
     case LETTER_W:
-        graphics_fill_rect(ctx, GRect(x, y, 1, 9), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 4, y, 1, 9), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 2, y + 6, 1, 3), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 9, 2, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 3, y + 9, 2, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 1, y + 10, 1, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 3, y + 10, 1, 1), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x, y, 1, 11), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 1, y + 7, 1, 2), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 2, y + 4, 1, 3), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 3, y + 7, 1, 2), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 4, y, 1, 11), 0, GCornerNone);
         break;
     }
 }
@@ -151,90 +137,71 @@ static void draw_letter(GContext* ctx, int32_t letter_enum, int16_t x, int16_t y
 static void draw_number(GContext* ctx, int32_t number, int16_t x, int16_t y) {
     switch (number) {
     case 0:
-        graphics_fill_rect(ctx, GRect(x + 1, y, 3, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 1, 1, 9), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x, y, 5, 1), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x, y + 1, 1, 10), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 1, y + 10, 4, 1), 0, GCornerNone);
         graphics_fill_rect(ctx, GRect(x + 4, y + 1, 1, 9), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 1, y + 10, 3, 1), 0, GCornerNone);
         break;
     case 1:
-        graphics_fill_rect(ctx, GRect(x + 2, y, 1, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 1, y + 1, 2, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 2, y + 2, 1, 8), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 1, y + 10, 3, 1), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 4, y, 1, 11), 0, GCornerNone);
         break;
     case 2:
-        graphics_fill_rect(ctx, GRect(x + 1, y, 3, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 1, 1, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 4, y + 1, 1, 4), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 3, y + 5, 1, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 2, y + 6, 1, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 1, y + 7, 1, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 8, 1, 2), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 10, 5, 1), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x, y, 5, 1), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 4, y + 1, 1, 5), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x, y + 5, 4, 1), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x, y + 6, 1, 5), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 1, y + 10, 4, 1), 0, GCornerNone);
         break;
     case 3:
-        graphics_fill_rect(ctx, GRect(x + 1, y, 3, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 1, 1, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 4, y + 1, 1, 4), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 2, y + 5, 2, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 4, y + 6, 1, 4), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 9, 1, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 1, y + 10, 3, 1), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x, y, 5, 1), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 4, y + 1, 1, 10), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x, y + 5, 4, 1), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x, y + 10, 4, 1), 0, GCornerNone);
         break;
     case 4:
-        graphics_fill_rect(ctx, GRect(x + 3, y, 1, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 2, y + 1, 2, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 1, y + 2, 1, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 3, y + 2, 1, 4), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 3, 1, 3), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 6, 5, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 3, y + 7, 1, 4), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x, y, 1, 6), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 1, y + 5, 3, 1), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 4, y, 1, 11), 0, GCornerNone);
         break;
     case 5:
         graphics_fill_rect(ctx, GRect(x, y, 5, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 1, 1, 4), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 5, 4, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 4, y + 6, 1, 4), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 9, 1, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 1, y + 10, 3, 1), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x, y + 1, 1, 5), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 1, y + 5, 4, 1), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 4, y + 6, 1, 5), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x, y + 10, 4, 1), 0, GCornerNone);
         break;
     case 6:
-        graphics_fill_rect(ctx, GRect(x + 1, y, 3, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 1, 1, 4), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 4, y + 1, 1, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 5, 4, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 6, 1, 4), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 4, y + 6, 1, 4), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 1, y + 10, 3, 1), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x, y, 5, 1), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x, y + 1, 1, 10), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 1, y + 10, 4, 1), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 4, y + 5, 1, 5), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 1, y + 5, 3, 1), 0, GCornerNone);
         break;
     case 7:
         graphics_fill_rect(ctx, GRect(x, y, 5, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 4, y + 1, 1, 2), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 3, y + 3, 1, 2), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 2, y + 5, 1, 6), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 4, y + 1, 1, 10), 0, GCornerNone);
         break;
     case 8:
-        graphics_fill_rect(ctx, GRect(x + 1, y, 3, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 1, 1, 4), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 4, y + 1, 1, 4), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x, y, 5, 1), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x, y + 1, 1, 10), 0, GCornerNone);
         graphics_fill_rect(ctx, GRect(x + 1, y + 5, 3, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 6, 1, 4), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 4, y + 6, 1, 4), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 4, y + 1, 1, 10), 0, GCornerNone);
         graphics_fill_rect(ctx, GRect(x + 1, y + 10, 3, 1), 0, GCornerNone);
         break;
     case 9:
-        graphics_fill_rect(ctx, GRect(x + 1, y, 3, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 1, 1, 4), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 4, y + 1, 1, 4), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 1, y + 5, 4, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 4, y + 6, 1, 4), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x, y + 9, 1, 1), 0, GCornerNone);
-        graphics_fill_rect(ctx, GRect(x + 1, y + 10, 3, 1), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x, y, 5, 1), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x, y + 1, 1, 5), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 1, y + 5, 3, 1), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x + 4, y + 1, 1, 10), 0, GCornerNone);
+        graphics_fill_rect(ctx, GRect(x, y + 10, 4, 1), 0, GCornerNone);
         break;
     default:
         break;
     }
 }
+
+static void draw_hand(GContext* ctx, GPoint pivot, int32_t trigangle, int32_t width, int32_t length,
+                      int32_t tail) {}
 
 static void init(void);
 static void window_load(Window* window);
@@ -274,8 +241,8 @@ static void overlay_update(Layer* layer, GContext* ctx) {
     draw_hand(ctx, s_east_dial, s_battery_hand_trigangle, 2, 16, 0);
     draw_hand(ctx, s_south_dial, s_notification_hand_trigangle, 2, 16, 0);
     draw_hand(ctx, s_west_dial, s_step_hand_trigangle, 2, 16, 0);
-    draw_hand(ctx, s_center, s_hour_hand_trigangle, 3, 60, 12);
-    draw_hand(ctx, s_center, s_minute_hand_trigangle, 3, 96, 12);
+    draw_hand(ctx, s_center, s_hour_hand_trigangle, 4, 66, 18);
+    draw_hand(ctx, s_center, s_minute_hand_trigangle, 4, 108, 18);
 }
 
 int main(void) {
